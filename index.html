@@ -1,11 +1,54 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-  <meta charset="UTF-8">
-  <title>c0der95</title>
-</head>
-<body>
-  <h1>Merhaba Dünya!</h1>
-  <p>Sitem başarıyla yayında.</p>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101820">
+    <meta name="description" content="RP sırasında ortaya çıkan ipuçlarıyla adım adım açılan Akaryu hafıza arşivi.">
+    <title>Akaryu | Hafıza Arşivi</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="archive.js" defer></script>
+  </head>
+  <body>
+    <main class="archive-shell">
+      <header class="masthead">
+        <p class="eyebrow">AKARYU · KİŞİSEL ARŞİV</p>
+        <h1>Hafıza Arşivi</h1>
+        <p class="intro">Bazı kayıtlar ancak doğru ipucu ortaya çıktığında açılır.</p>
+      </header>
+
+      <section class="archive" aria-labelledby="archive-heading">
+        <div class="archive-heading">
+          <div>
+            <p class="eyebrow">KAYITLAR</p>
+            <h2 id="archive-heading">Hatırlananlar</h2>
+          </div>
+          <p class="progress" id="progress" aria-live="polite">Arşiv yükleniyor…</p>
+        </div>
+
+        <p class="empty-state" id="empty-state" hidden>
+          Arşivde henüz kayıt yok. RP’de bir ipucu netleştiğinde, kaydı GitHub’daki
+          <code>memories.json</code> dosyasına ekle; burada sıradaki kayıt olarak açılabilir.
+        </p>
+        <ol class="memory-list" id="memory-list" aria-live="polite"></ol>
+
+        <div class="controls">
+          <button class="reveal-button" id="reveal-button" type="button" disabled>
+            Sıradaki kaydı aç
+          </button>
+          <button class="reset-button" id="reset-button" type="button" hidden>
+            Arşivi baştan göster
+          </button>
+        </div>
+        <p class="storage-note">
+          Açılan kayıtlar bu tarayıcıda saklanır. Gizli sekmede veya başka bir cihazda
+          arşiv yeniden başlar.
+        </p>
+      </section>
+
+      <footer>
+        <p>Kayıtların sırası ve metni <code>memories.json</code> dosyasından yönetilir.</p>
+      </footer>
+    </main>
+  </body>
 </html>
