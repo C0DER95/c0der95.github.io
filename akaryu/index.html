@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Akaryu // Karakter Dosyası</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <button class="menu-button" id="menuButton" aria-label="Menüyü aç">
+      <span></span><span></span>
+    </button>
+    <a class="brand" href="#profil" aria-label="Akaryu wiki ana sayfa">
+      <span class="brand-mark">A</span>
+      <span><b>AKARYU</b><small>ARŞİV 07</small></span>
+    </a>
+    <nav class="topnav" aria-label="Ana bağlantılar">
+      <a href="#hikaye">HİKÂYE</a>
+      <a href="#hafiza">HAFIZA</a>
+      <a href="#guc">GÜÇLER</a>
+      <a href="#aile">AİLE</a>
+    </nav>
+    <button class="sound-button" id="soundButton" aria-label="Sesi aç veya kapat">
+      <span class="sound-bars"><i></i><i></i><i></i><i></i></span>
+      <span id="soundLabel">SESSİZ</span>
+    </button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <p class="sidebar-label">DOSYA İÇERİĞİ</p>
+    <nav id="sideNav"></nav>
+    <div class="archive-status">
+      <span class="status-dot"></span>
+      <div><small>DURUM</small><strong>ARŞİV AKTİF</strong></div>
+    </div>
+  </aside>
+
+  <main id="app" tabindex="-1"></main>
+
+  <div class="progress-line"><span id="progress"></span></div>
+  <script src="app.js"></script>
+</body>
+</html>
